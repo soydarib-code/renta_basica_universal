@@ -859,534 +859,394 @@ footer {
     font-size: 0.85rem;
   }
 }
+/* Razones - Manu Perez */
 
-/* razones manu perez */
 .razones {
-	width: 90%;
-	max-width: 1300px;
-	margin: 50px auto;
-	perspective: 1200px;
+    width: 90%;
+    max-width: 1300px;
+    margin: 50px auto;
+    perspective: 1200px;
 }
+
 .tarjeta {
-	display: grid;
-	width: 100%;
-	transform-style: preserve-3d;
-	transition: transform 0.8s ease;
+    display: grid;
+    width: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+    cursor: pointer;
 }
-/* Animación de giro */
+
+/* Animación de giro al hacer clic */
+
+.tarjeta.girada {
+    transform: rotateY(180deg);
+}
+
 .cara {
-	grid-area: 1 / 1;
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	gap: 35px;
-	padding: 35px;
-	background-color: #268c67;
-	border-radius: 14px;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-	backface-visibility: hidden;
+    grid-area: 1 / 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    padding: 35px;
+    background-color: #268c67;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    backface-visibility: hidden;
 }
+
 .cara-trasera {
-	transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
-@media (hover: hover) and (pointer: fine) {
-.tarjeta:hover {
-	transform: rotateY(180deg);
-}
-}
+
 /* Título móvil */
+
 .titulo-razones-movil {
-	display: none;
+    display: none;
 }
+
 /* Video */
+
 .video-razones {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	width: 45%;
-	min-width: 0;
-	aspect-ratio: 16 / 9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45%;
+    min-width: 0;
+    aspect-ratio: 16 / 9;
 }
+
 .videoi {
-	display: block;
-	width: 100%;
-	height: 100%;
-	border: none;
-	border-radius: 14px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 14px;
 }
+
 /* Contenido */
+
 .contenido-razones {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	width: 55%;
-	min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 55%;
+    min-width: 0;
 }
+
 .contenido-contra {
-	width: 55%;
+    width: 55%;
 }
+
 /* Título argumentos */
+
 .titulo-argumentos {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.7rem;
-	color: #ffffff;
-	text-align: center;
-	margin-bottom: 20px;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.7rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
 }
+
 /* Introducción */
+
 .texto-intro {
-	width: 100%;
-	padding: 20px 24px;
-	margin-bottom: 25px;
-	background-color: #17694e;
-	border-radius: 12px;
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.9rem;
-	line-height: 1.6;
-	color: #ffffff;
-	text-align: left;
+    width: 100%;
+    padding: 20px 24px;
+    margin-bottom: 25px;
+    background-color: #17694e;
+    border-radius: 12px;
+    font-family: 'Clarity City', Arial, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ffffff;
+    text-align: left;
 }
+
 /* Argumentos */
+
 .lineas-argumentos {
-	width: 100%;
+    width: 100%;
 }
+
 .linea-argumento {
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.9rem;
-	line-height: 1.6;
-	color: #ffffff;
-	text-align: left;
-	padding: 12px 0;
-	border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    font-family: 'Clarity City', Arial, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ffffff;
+    text-align: left;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
 }
+
 .linea-argumento:last-child {
-	border-bottom: none;
+    border-bottom: none;
 }
+
 /* Listas móvil */
+
 .listas-movil {
-	display: none;
+    display: none;
 }
+
 .grupo-lista {
-	margin-bottom: 25px;
+    margin-bottom: 25px;
 }
+
 .grupo-lista h2 {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.2rem;
-	color: #ffffff;
-	text-align: center;
-	margin-bottom: 18px;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.2rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 18px;
 }
+
 .grupo-lista ul {
-	list-style: none;
-	padding: 0;
-	margin: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
+
 .grupo-lista li {
-	display: flex;
-	align-items: flex-start;
-	gap: 12px;
-	margin-bottom: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
 }
+
 .punto-razon {
-	display: block;
-	flex-shrink: 0;
-	width: 12px;
-	height: 12px;
-	margin-top: 5px;
-	background-color: #f2a413;
-	border-radius: 50%;
+    display: block;
+    flex-shrink: 0;
+    width: 12px;
+    height: 12px;
+    margin-top: 5px;
+    background-color: #f2a413;
+    border-radius: 50%;
 }
+
 .linea-razon {
-	display: block;
-	flex: 1;
-	min-width: 0;
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.85rem;
-	line-height: 1.6;
-	color: #ffffff;
+    display: block;
+    flex: 1;
+    min-width: 0;
+    font-family: 'Clarity City', Arial, sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #ffffff;
 }
+
 /* Explorador de argumentos - Manuel Perez */
+
 .analisis-rbu {
-	width: 90%;
-	max-width: 1050px;
-	margin: 0 auto 70px;
-	padding: 35px;
-	background-color: #eaf2ed;
-	border-radius: 14px;
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto 70px;
+    padding: 35px;
+    background-color: #eaf2ed;
+    border-radius: 14px;
 }
+
 .analisis-rbu h2 {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.6rem;
-	color: #174c38;
-	text-align: center;
-	margin-bottom: 18px;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 1.6rem;
+    color: #174c38;
+    text-align: center;
+    margin-bottom: 18px;
 }
+
 .analisis-rbu p {
-	font-size: 0.95rem;
-	line-height: 1.7;
-	color: #333333;
-	text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #333333;
+    text-align: center;
 }
+
 .analisis-controles {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex-wrap: wrap;
-	gap: 15px;
-	margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
 }
+
 .analisis-controles label {
-	color: #174c38;
-	font-weight: bold;
+    color: #174c38;
+    font-weight: bold;
 }
+
 .analisis-controles select {
-	padding: 12px;
-	border: 1px solid #268c67;
-	border-radius: 8px;
-	font-size: 0.9rem;
-	background-color: #ffffff;
+    padding: 12px;
+    border: 1px solid #268c67;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    background-color: #ffffff;
 }
+
 .analisis-controles button {
-	padding: 12px 20px;
-	background-color: #f2a413;
-	color: #174c38;
-	border: none;
-	border-radius: 10px;
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 0.85rem;
-	cursor: pointer;
-	transition: background-color 0.3s ease;
+    padding: 12px 20px;
+    background-color: #f2a413;
+    color: #174c38;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
+
 .analisis-controles button:hover {
-	background-color: #ffd46b;
+    background-color: #ffd46b;
 }
+
 .resultado-tema {
-	margin-top: 25px;
-	padding: 20px;
-	min-height: 80px;
-	background-color: #ffffff;
-	border-left: 5px solid #f2a413;
-	border-radius: 8px;
+    margin-top: 25px;
+    padding: 20px;
+    min-height: 80px;
+    background-color: #ffffff;
+    border-left: 5px solid #f2a413;
+    border-radius: 8px;
 }
+
 /* Responsive tablet */
+
 @media (max-width: 1024px) {
-/* razones manu perez */
-.razones {
-	display: grid;
-	width: 90%;
-	max-width: 1300px;
-	margin: 50px auto;
-	perspective: 1200px;
+
+    .razones {
+        display: grid;
+    }
+
+    .cara {
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px;
+    }
+
+    .video-razones {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .contenido-razones {
+        width: 100%;
+        flex: none;
+    }
+
+    .texto-intro {
+        text-align: center;
+    }
 }
-.tarjeta {
-	display: grid;
-	width: 100%;
-	transform-style: preserve-3d;
-	transition: transform 0.8s ease;
-}
-/* Animación de giro */
-.cara {
-	grid-area: 1 / 1;
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	gap: 35px;
-	padding: 35px;
-	background-color: #268c67;
-	border-radius: 14px;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-	backface-visibility: hidden;
-}
-.cara-trasera {
-	transform: rotateY(180deg);
-}
-@media (min-width: 768px) {
-	.tarjeta:hover {
-		transform: rotateY(180deg);
-	}
-}
-/* Título móvil */
-.titulo-razones-movil {
-	display: none;
-}
-/* Video */
-.video-razones {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	width: 45%;
-	min-width: 0;
-	aspect-ratio: 16 / 9;
-}
-.videoi {
-	display: block;
-	width: 100%;
-	height: 100%;
-	border: none;
-	border-radius: 14px;
-}
-/* Contenido */
-.contenido-razones {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	flex: 1;
-	min-width: 0;
-}
-/* Título argumentos */
-.titulo-argumentos {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.7rem;
-	color: #ffffff;
-	text-align: center;
-	margin-bottom: 20px;
-}
-/* Introducción */
-.texto-intro {
-	width: 100%;
-	padding: 20px 24px;
-	margin-bottom: 25px;
-	background-color: #17694e;
-	border-radius: 12px;
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.9rem;
-	line-height: 1.6;
-	color: #ffffff;
-	text-align: left;
-}
-/* Argumentos */
-.lineas-argumentos {
-	width: 100%;
-}
-.linea-argumento {
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.9rem;
-	line-height: 1.6;
-	color: #ffffff;
-	text-align: left;
-	padding: 12px 0;
-	border-bottom: 1px solid rgba(255, 255, 255, 0.4);
-}
-.linea-argumento:last-child {
-	border-bottom: none;
-}
-/* Listas móvil */
-.listas-movil {
-	display: none;
-}
-.grupo-lista {
-	margin-bottom: 25px;
-}
-.grupo-lista h2 {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.2rem;
-	color: #ffffff;
-	text-align: center;
-	margin-bottom: 18px;
-}
-.grupo-lista ul {
-	list-style: none;
-	padding: 0;
-	margin: 0;
-}
-.grupo-lista li {
-	display: flex;
-	align-items: flex-start;
-	gap: 12px;
-	margin-bottom: 18px;
-}
-.punto-razon {
-	display: block;
-	flex-shrink: 0;
-	width: 12px;
-	height: 12px;
-	margin-top: 5px;
-	background-color: #f2a413;
-	border-radius: 50%;
-}
-.linea-razon {
-	display: block;
-	flex: 1;
-	min-width: 0;
-	font-family: 'Clarity City', Arial, sans-serif;
-	font-size: 0.85rem;
-	line-height: 1.6;
-	color: #ffffff;
-}
-/* Explorador de argumentos - Manuel Perez */
-.analisis-rbu {
-	width: 90%;
-	max-width: 1050px;
-	margin: 0 auto 70px;
-	padding: 35px;
-	background-color: #eaf2ed;
-	border-radius: 14px;
-}
-.analisis-rbu h2 {
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 1.6rem;
-	color: #174c38;
-	text-align: center;
-	margin-bottom: 18px;
-}
-.analisis-rbu p {
-	font-size: 0.95rem;
-	line-height: 1.7;
-	color: #333333;
-	text-align: center;
-}
-.analisis-controles {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex-wrap: wrap;
-	gap: 15px;
-	margin-top: 25px;
-}
-.analisis-controles label {
-	color: #174c38;
-	font-weight: bold;
-}
-.analisis-controles select {
-	padding: 12px;
-	border: 1px solid #268c67;
-	border-radius: 8px;
-	font-size: 0.9rem;
-	background-color: #ffffff;
-}
-.analisis-controles button {
-	padding: 12px 20px;
-	background-color: #f2a413;
-	color: #174c38;
-	border: none;
-	border-radius: 10px;
-	font-family: 'Archivo Black', sans-serif;
-	font-size: 0.85rem;
-	cursor: pointer;
-	transition: background-color 0.3s ease;
-}
-.analisis-controles button:hover {
-	background-color: #ffd46b;
-}
-.resultado-tema {
-	margin-top: 25px;
-	padding: 20px;
-	min-height: 80px;
-	background-color: #ffffff;
-	border-left: 5px solid #f2a413;
-	border-radius: 8px;
-}
-/* Responsive tablet */
-@media (max-width: 1024px) {
-	.cara {
-		flex-direction: column;
-		gap: 25px;
-		padding: 30px;
-	}
-	.video-razones {
-		width: 100%;
-		max-width: 650px;
-	}
-	.contenido-razones {
-		width: 100%;
-		flex: none;
-	}
-	.texto-intro {
-		text-align: center;
-	}
-}
+
 /* Responsive celular */
+
 @media (max-width: 767px) {
-	.razones {
-		width: calc(100% - 30px);
-		margin: 25px auto;
-	}
-	.cara {
-		flex-direction: column;
-		gap: 20px;
-		padding: 20px;
-		border-radius: 14px;
-	}
-	.titulo-razones-movil {
-		display: block;
-		font-family: 'Archivo Black', sans-serif;
-		font-size: 1.5rem;
-		color: #ffffff;
-		text-align: center;
-		margin-bottom: 5px;
-	}
-	.video-razones {
-		width: 100%;
-		aspect-ratio: 16 / 9;
-		margin: 0;
-	}
-	.videoi {
-		border-radius: 12px;
-	}
-	.contenido-razones {
-		width: 100%;
-		align-items: center;
-	}
-	.texto-intro,
-	.titulo-argumentos,
-	.lineas-argumentos {
-		display: none;
-	}
-	.listas-movil {
-		display: block;
-		width: 100%;
-	}
-	.grupo-lista {
-		margin-bottom: 25px;
-	}
-	.grupo-lista h2 {
-		font-size: 1.2rem;
-		margin-bottom: 18px;
-	}
-	.grupo-lista ul {
-		list-style: none;
-		padding: 0;
-		margin: 0;
-	}
-	.grupo-lista li {
-		display: flex;
-		align-items: flex-start;
-		gap: 12px;
-		margin-bottom: 18px;
-	}
-	.punto-razon {
-		flex-shrink: 0;
-		width: 12px;
-		height: 12px;
-		margin-top: 5px;
-		background-color: #f2a413;
-		border-radius: 50%;
-	}
-	.linea-razon {
-		flex: 1;
-		min-width: 0;
-		font-size: 0.85rem;
-		line-height: 1.6;
-		color: #ffffff;
-	}
-	/* Adaptación para celulares */
-	.analisis-rbu {
-		width: calc(100% - 36px);
-		padding: 25px 18px;
-		margin-bottom: 45px;
-	}
-	.analisis-rbu h2 {
-		font-size: 1.3rem;
-	}
-	.analisis-controles {
-		flex-direction: column;
-		align-items: stretch;
-	}
-	.analisis-controles select,
-	.analisis-controles button {
-		width: 100%;
-	}
-}
+
+    .razones {
+        width: calc(100% - 30px);
+        margin: 25px auto;
+    }
+
+    .cara {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .titulo-razones-movil {
+        display: block;
+        font-family: 'Archivo Black', sans-serif;
+        font-size: 1.5rem;
+        color: #ffffff;
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    .video-razones {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        margin: 0;
+    }
+
+    .videoi {
+        border-radius: 12px;
+    }
+
+    .contenido-razones {
+        width: 100%;
+        align-items: center;
+    }
+
+    .texto-intro,
+    .titulo-argumentos,
+    .lineas-argumentos {
+        display: none;
+    }
+
+    .listas-movil {
+        display: block;
+        width: 100%;
+    }
+
+    .grupo-lista {
+        margin-bottom: 25px;
+    }
+
+    .grupo-lista h2 {
+        font-size: 1.2rem;
+        margin-bottom: 18px;
+    }
+
+    .grupo-lista ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .grupo-lista li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .punto-razon {
+        flex-shrink: 0;
+        width: 12px;
+        height: 12px;
+        margin-top: 5px;
+        background-color: #f2a413;
+        border-radius: 50%;
+    }
+
+    .linea-razon {
+        flex: 1;
+        min-width: 0;
+        font-size: 0.85rem;
+        line-height: 1.6;
+        color: #ffffff;
+    }
+
+    /* Explorador de argumentos en celulares */
+
+    .analisis-rbu {
+        width: calc(100% - 36px);
+        padding: 25px 18px;
+        margin-bottom: 45px;
+    }
+
+    .analisis-rbu h2 {
+        font-size: 1.3rem;
+    }
+
+    .analisis-controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .analisis-controles select,
+    .analisis-controles button {
+        width: 100%;
+    }
 }
 /* Consecuencias Mati schendel */
 .plata-img {

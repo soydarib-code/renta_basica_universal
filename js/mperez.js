@@ -11,3 +11,16 @@ function analizarTema() {
 		document.getElementById("resultadoTema").innerHTML = "Primero tenés que seleccionar un tema para conocer su reflexión.";
 	}
 }
+
+// manu perez
+var tarjeta = document.querySelector(".tarjeta");
+
+if (tarjeta) {
+    tarjeta.addEventListener("click", function(evento) {
+        if (evento.target.closest("iframe, button, a, input, select, textarea")) {
+            return;
+        }
+
+        tarjeta.classList.toggle("girada");
+    });
+}
