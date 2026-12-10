@@ -1,0 +1,140 @@
+<!-- mati schendel -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="../img/logos/logoVerdeSinFondo.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Comic+Relief:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="../css/style.css" rel="stylesheet" />
+    <title>RBU | Consecuencias</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img alt="Logo del RBU" src="../img/logos/logoTransparente.png" />
+        </div>
+        <button aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="menuNav">
+            <a href="../index.html">Inicio</a>
+            <a href="./normativa.html">Normativa</a>
+            <a href="./razones.html">Razones</a>
+            <a href="./consecuencias.html">Consecuencias</a>
+            <a href="./datos.html">Datos</a>
+        </nav>
+    </header>
+    <main class="consecuencias-main">
+        <img alt="Dinero" class="plata-img" src="../img/img-consecuencias/dinero.png" />
+        <section class="consecuencias-encabezado">
+            <h1>Consecuencias de la RBU</h1>
+        </section>
+        <section class="flex-general">
+            <div class="cons-card">
+                <div class="cons-card-top">
+                    <h2>Efectos en el empleo</h2>
+                </div>
+                <p>Al recibir un ingreso garantizado sin condiciones, algunas personas podrían reducir sus horas de
+                    trabajo o dejar de buscar empleo. Esto podría modificar la cantidad de horas trabajadas en algunos
+                    sectores, aunque no ocurre necesariamente en todos los casos. También es posible que ciertas
+                    personas aprovechen el ingreso para estudiar o buscar mejores empleos. Por eso, los efectos
+                    laborales se deben evaluar con datos y no darlos por seguros. También habría que mirar qué sucede
+                    con la búsqueda de empleo, el estudio y las tareas de cuidado, porque una misma transferencia puede
+                    influir de manera distinta según la situación de cada persona.</p>
+            </div>
+            <div class="cons-card">
+                <div class="cons-card-top">
+                    <h2>Aumento de impuestos y gasto público</h2>
+                </div>
+                <p>Financiar una renta para toda la población requiere recursos enormes. Para conseguirlos, el Estado
+                    tendría que subir impuestos o recortar otros gastos, como salud o educación, y eso podría afectar a
+                    quienes dependen de esos servicios públicos. Sin embargo, el efecto depende de cómo se financie la
+                    propuesta: impuestos, reasignaciones u otras fuentes no tienen las mismas consecuencias. Hay que
+                    calcular el costo antes de decidir. Además, una propuesta debería aclarar si se mantendrían
+                    programas como la AUH y las jubilaciones. Agregar una RBU a las prestaciones actuales no tendría el
+                    mismo costo que reemplazar parte de ellas, y cada alternativa afectaría de modo diferente a las
+                    familias.</p>
+            </div>
+            <div class="cons-card">
+                <div class="cons-card-top">
+                    <h2>Dificultad para mantener pagos</h2>
+                </div>
+                <p>Pagar un monto mensual a millones de personas supone un costo muy alto y permanente. Si la economía
+                    se desacelera o la recaudación cae, el Estado podría no poder sostener los pagos, y la inflación
+                    podría reducir el valor real de lo recibido. Si el monto se actualiza con los precios, también
+                    tendría que preverse cómo sostener esos aumentos año tras año. La continuidad del pago es una
+                    cuestión central. Para que una medida de este tipo sea sostenible no alcanza con financiar el primer
+                    año: también hay que prever qué pasaría si bajara la recaudación o si aumentara el costo de vida.
+                </p>
+            </div>
+        </section>
+        <section class="calculadora-costo">
+            <h2>Calculadora RBU</h2>
+            <p>Queres saber cuanto costaria el RBU ? Probalo!</p>
+            <input id="ingresoPersona" min="0" placeholder="Ingreso mensual por persona" type="number" />
+            <input id="cantidadPersonas" min="0" placeholder="Cantidad de personas" type="number" />
+            <div class="botones-costo">
+                <button onclick="calcularCosto()" type="button">Calcular</button>
+                <button onclick="limpiarCosto()" type="button">Limpiar</button>
+            </div>
+            <div class="resultado-costo" id="resultadoCosto"></div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-marca">
+            <div class="logo-footer">
+                <img alt="Logo del RBU" src="../img/logos/logoTransparente.png" />
+            </div>
+        </div>
+        <nav class="footer-links">
+            <h3>Navegación</h3>
+            <a href="../index.html">Inicio</a>
+            <a href="./normativa.html">Normativa</a>
+            <a href="./razones.html">Razones</a>
+            <a href="./consecuencias.html">Consecuencias</a>
+            <a href="./datos.html">Datos</a>
+        </nav>
+        <div class="footer-redes">
+            <h3>Síguenos</h3>
+            <div class="iconos-redes">
+                <a class="red-enlace" href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">
+                    <img alt="Facebook" src="../img/icons/facebook.png" /><span class="red-texto"><span
+                            class="red-nombre">Facebook</span><span class="red-cuenta">RBU | Comunidad</span></span>
+                </a>
+                <a class="red-enlace" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">
+                    <img alt="Instagram" src="../img/icons/instagram (1).png" /><span class="red-texto"><span
+                            class="red-nombre">Instagram</span><span class="red-cuenta">@rbu.en.debate</span></span>
+                </a>
+                <a class="red-enlace" href="https://www.youtube.com/" rel="noopener noreferrer" target="_blank">
+                    <img alt="YouTube" src="../img/icons/youtube.png" /><span class="red-texto"><span
+                            class="red-nombre">YouTube</span><span class="red-cuenta">RBU en debate</span></span>
+                </a>
+            </div>
+        </div>
+        <div class="footer-form">
+            <h3>¿Tienes dudas sobre la RBU?</h3>
+            <p class="intro-form">Completa este formulario para hacernos llegar tus preguntas sobre la RBU.</p>
+            <div class="formulario-consulta" id="formularioConsulta">
+                <label for="nombre">Nombre:</label>
+                <input id="nombre" name="nombre" type="text" />
+                <label for="email">Email:</label>
+                <input id="email" name="email" type="email" />
+                <label for="consulta">Consulta:</label>
+                <textarea id="consulta" name="consulta"></textarea>
+                <button onclick="enviarConsulta()" type="button">Enviar</button>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/barbosa.js"></script>
+    <script src="../js/schendel.js"></script>
+</body>
+
+</html>
